@@ -483,6 +483,7 @@ int KD_TREE<PointType>::Add_Points(PointVector & PointToAdd, bool downsample_on)
                 }
                 pthread_mutex_unlock(&working_flag_mutex);       
             }
+            tmp_counter ++;
         }
     }
     return tmp_counter;
